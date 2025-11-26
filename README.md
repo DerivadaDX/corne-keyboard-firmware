@@ -33,4 +33,3 @@ Este repositorio contiene la configuración y firmware para el teclado Corne (cr
 ## Notas
 
 - Asegúrese de usar una versión reciente de QMK.
-- Si utiliza QMK MSYS en Windows, la ruta puede ser similar a `C:\\qmk_msys\\qmk_firmware`.
