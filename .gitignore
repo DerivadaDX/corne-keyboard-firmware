@@ -1,0 +1,6 @@
+# QMK / build artifacts
+*.uf2
+*.hex
+*.bin
+.build/
+.qmk/
