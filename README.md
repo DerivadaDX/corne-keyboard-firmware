@@ -4,7 +4,8 @@ Este repositorio contiene la configuración y firmware para el teclado Corne (cr
 
 ## Compilar firmware
 
-- **Reemplazar carpeta `crkbd` en QMK**: Copiar la carpeta `crkbd` de este repo a la ruta de instalación de QMK (ej. `qmk_firmware/keyboards/crkbd`).
+- **Reemplazar carpeta `crkbd` en QMK**: Copiar la carpeta `crkbd` de este repo a la ruta de instalación de QMK (ej.
+  `qmk_firmware/keyboards/crkbd`).
 - **Comando de compilación**:
   ```bash
   qmk compile -kb crkbd/r2g -km default -e CONVERT_TO=elite_pi
@@ -14,8 +15,10 @@ Este repositorio contiene la configuración y firmware para el teclado Corne (cr
 ## Flashear el firmware
 
 1. Desconectar el teclado y el cable que une ambas mitades.
-2. Mantener presionado el botón de reset (orificio bajo la pantalla) y conectar el teclado mientras se mantiene presionado.
-3. Aparecerá una unidad de almacenamiento del RP2040. Arrastrar el archivo `.uf2` a esa unidad; el teclado se reiniciará automáticamente.
+2. Mantener presionado el botón de reset (orificio bajo la pantalla) y conectar el teclado mientras se mantiene
+   presionado.
+3. Aparecerá una unidad de almacenamiento del RP2040. Arrastrar el archivo `.uf2` a esa unidad; el teclado se reiniciará
+   automáticamente.
 4. Repetir el procedimiento para la otra mitad del teclado.
 
 ## Archivo compilado incluido
