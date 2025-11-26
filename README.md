@@ -2,15 +2,21 @@
 
 Este repositorio contiene la configuración y firmware para el teclado Corne (crkbd) con RP2040 (Elite Pi).
 
+## Estructura del repositorio
+
+- `qmk/`: fuentes para QMK (antes `crkbd/`).
+- `firmware/`: artefactos compilados (`.uf2`, `.hex`).
+- `docs/`: documentación adicional (ver `docs/flash.md`).
+- `scripts/`: utilidades (ver `scripts/build.sh`).
+
 ## Compilar firmware
 
-- **Reemplazar carpeta `crkbd` en QMK**: Copiar la carpeta `crkbd` de este repo a la ruta de instalación de QMK (ej.
-  `qmk_firmware/keyboards/crkbd`).
+- **Ubicar fuentes**: La carpeta de fuentes se encuentra en `qmk/crkbd/`. Copie `qmk/crkbd` a su instalación de QMK en `qmk_firmware/keyboards/crkbd`.
 - **Comando de compilación**:
   ```bash
   qmk compile -kb crkbd/r2g -km default -e CONVERT_TO=elite_pi
   ```
-- **Ubicación del artefacto**: El archivo `.uf2` generado se encontrará en la raíz de `qmk_firmware`.
+- **Artefacto**: Copie el `.uf2` resultante a `firmware/` (o use `scripts/build.sh` que lo copia automáticamente).
 
 ## Flashear el firmware
 
@@ -23,9 +29,9 @@ Este repositorio contiene la configuración y firmware para el teclado Corne (cr
 
 ## Archivo compilado incluido
 
-- `crkbd_r2g_default_elite_pi.uf2`: build precompilado listo para flashear en cada mitad.
+- `firmware/crkbd_r2g_default_elite_pi.uf2`: build precompilado listo para flashear en cada mitad.
 
 ## Notas
 
 - Asegúrese de usar una versión reciente de QMK.
-- Si utiliza QMK MSYS en Windows, la ruta puede ser similar a `C:\qmk_msys\qmk_firmware`.
+- Si utiliza QMK MSYS en Windows, la ruta puede ser similar a `C:\\qmk_msys\\qmk_firmware`.
