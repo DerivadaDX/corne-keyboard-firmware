@@ -8,25 +8,37 @@ KEYBOARD="crkbd/r2g"
 KEYMAP="default"
 EXTRA="CONVERT_TO=elite_pi"
 
-# Optional: allow overriding via env vars
-KEYBOARD=${KEYBOARD:${KEYBOARD}}
-KEYMAP=${KEYMAP:${KEYMAP}}
-EXTRA=${EXTRA:${EXTRA}}
+# Opcional: override mediante variables de entorno
+: ${KEYBOARD:=$KEYBOARD}
+: ${KEYMAP:=$KEYMAP}
+: ${EXTRA:=$EXTRA}
 
-# Run build
+# Copiar fuentes al árbol de QMK antes de compilar
+if command -v qmk >/dev/null 2>&1; then
+  qmk_root_dir="$(qmk doctor 2>/dev/null | awk -F': ' '/QMK Firmware directory/ {print $2}')"
+fi
+
+if [[ -z "${qmk_root_dir:-}" || ! -d "$qmk_root_dir" ]]; then
+  echo "No se detectó la raíz de QMK automáticamente. Configure QMK o copie manualmente ./crkbd a qmk_firmware/keyboards/crkbd" >&2
+else
+  mkdir -p "$qmk_root_dir/keyboards/crkbd"
+  rsync -a --delete ./crkbd/ "$qmk_root_dir/keyboards/crkbd/"
+  echo "Fuentes copiadas a $qmk_root_dir/keyboards/crkbd"
+fi
+
+# Compilar
 qmk compile -kb "$KEYBOARD" -km "$KEYMAP" -e "$EXTRA"
 
-# Copy resulting UF2 to firmware folder if found in qmk_firmware root
-artifact="$(ls -1 *.uf2(N[1]) 2>/dev/null || true)"
+# Copiar el UF2 resultante a ./firmware
+artifact="$(ls -1 "$qmk_root_dir"/*.uf2(N[1]) 2>/dev/null || true)"
 if [[ -z "$artifact" ]]; then
-  # Try common QMK output path
-  artifact="$(ls -1 ../*.uf2(N[1]) 2>/dev/null || true)"
+  artifact="$(ls -1 *.uf2(N[1]) 2>/dev/null || true)"
 fi
 
 if [[ -n "$artifact" ]]; then
   mkdir -p ./firmware
   cp -v "$artifact" ./firmware/
-  echo "Copied $artifact to ./firmware/"
+  echo "Copiado $artifact a ./firmware/"
 else
-  echo "No UF2 artifact found. Ensure qmk outputs to current dir."
+  echo "No se encontró artefacto UF2. Verifique la salida de QMK." >&2
 fi
