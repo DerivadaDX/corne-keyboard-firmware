@@ -4,10 +4,9 @@ Este repositorio contiene la configuración y firmware para el teclado Corne (cr
 
 ## Estructura del repositorio
 
-- `crkbd/`: fuentes para QMK (copia en `qmk_firmware/keyboards/crkbd`).
+- `crkbd/`: fuentes para QMK (copiar a `qmk_firmware/keyboards/crkbd`).
 - `firmware/`: artefactos compilados (`.uf2`, `.hex`).
-- `docs/`: documentación adicional (ver `docs/flash.md`).
-- `scripts/`: utilidades (ver `scripts/build.sh`).
+- `scripts/`: utilidades de build (ver `scripts/build.sh`).
 
 ## Compilar firmware
 
