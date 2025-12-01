@@ -10,7 +10,8 @@ Este repositorio contiene la configuración y firmware para el teclado Corne (cr
 
 ## Compilar firmware
 
-- **Ubicar fuentes**: La carpeta de fuentes se encuentra en `./crkbd`. Copie `./crkbd` a su instalación de QMK en `qmk_firmware/keyboards/crkbd` (o use `scripts/build.sh` que lo copia automáticamente).
+- **Ubicar fuentes**: La carpeta de fuentes se encuentra en `./crkbd`. Copie `./crkbd` a su instalación de QMK en
+  `qmk_firmware/keyboards/crkbd` (o use `scripts/build.sh` que lo copia automáticamente).
 - **Comando de compilación**:
   ```bash
   qmk compile -kb crkbd/r2g -km default -e CONVERT_TO=elite_pi
