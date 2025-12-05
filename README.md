@@ -1,36 +1,95 @@
-# Corne Keyboard Firmware (RP2040 / Elite Pi)
+# Corne Keyboard Firmware
 
-Este repositorio contiene la configuración y firmware para el teclado Corne (crkbd) con RP2040 (Elite Pi).
+Este repositorio contiene la configuración y firmware QMK + Vial para el teclado Corne (crkbd) con microcontrolador
+RP2040.
 
 ## Estructura del repositorio
 
-- `crkbd/`: fuentes para QMK (copiar a `qmk_firmware/keyboards/crkbd`).
-- `firmware/`: artefactos compilados (`.uf2`, `.hex`).
-- `scripts/`: utilidades de build (ver `scripts/build.sh`).
+- `crkbd/`: fuentes del teclado para Vial-QMK
+  - `keymaps/vial/`: configuración del keymap Vial
+  - `r2g/`: definición del hardware (keyboard.json, r2g.c)
+- `build.sh`: script automatizado de compilación
+- `qmk-environment.yml`: ambiente conda para QMK
 
-## Compilar firmware
+## Requisitos previos
 
-- **Ubicar fuentes**: La carpeta de fuentes se encuentra en `./crkbd`. Copie `./crkbd` a su instalación de QMK en
-  `qmk_firmware/keyboards/crkbd` (o use `scripts/build.sh` que lo copia automáticamente).
-- **Comando de compilación**:
-  ```bash
-  qmk compile -kb crkbd/r2g -km default -e CONVERT_TO=elite_pi
-  ```
-- **Artefacto**: Copie el `.uf2` resultante a `firmware/` (o use `scripts/build.sh` que lo copia automáticamente).
+### Instalar dependencias del sistema
+
+```bash
+sudo apt install pipx git make gcc-arm-none-eabi binutils-arm-none-eabi libnewlib-arm-none-eabi
+```
+
+### Clonar Vial-QMK
+
+```bash
+git clone https://github.com/vial-kb/vial-qmk.git ~/Desarrollo/DerivadaDX/vial-qmk
+cd ~/Desarrollo/DerivadaDX/vial-qmk
+make git-submodules
+```
+
+### Configurar QMK
+
+```bash
+conda env create -f qmk-environment.yml
+conda activate qmk
+```
+
+## Compilar el firmware
+
+### Usando el script automatizado
+
+```bash
+make build
+# o directamente:
+./build.sh
+```
+
+El script `build.sh`:
+
+1. Activa el ambiente conda `qmk`
+2. Copia automáticamente las fuentes de `./crkbd` a `~/Desarrollo/DerivadaDX/vial-qmk/keyboards/crkbd`
+3. Compila el firmware con `make crkbd/r2g:vial`
+4. Mueve el archivo `.uf2` resultante a `./.build/`
+5. Limpia y restaura el repositorio vial-qmk
 
 ## Flashear el firmware
 
-1. Desconectar el teclado y el cable que une ambas mitades.
-2. Mantener presionado el botón de reset (orificio bajo la pantalla) y conectar el teclado mientras se mantiene
-   presionado.
-3. Aparecerá una unidad de almacenamiento del RP2040. Arrastrar el archivo `.uf2` a esa unidad; el teclado se reiniciará
-   automáticamente.
-4. Repetir el procedimiento para la otra mitad del teclado.
+### Procedimiento de flasheo
 
-## Archivo compilado incluido
+1. **Desconectar** el cable USB y el cable TRRS que une ambas mitades del teclado.
 
-- `firmware/crkbd_r2g_default_elite_pi.uf2`: build precompilado listo para flashear en cada mitad.
+2. **Quitar la tapa** del microcontrolador.
 
-## Notas
+3. **Entrar en modo bootloader**:
 
-- Asegúrese de usar una versión reciente de QMK.
+   - Mantener presionado el botón de reset superior (el más cercano al conector USB)
+   - Mientras mantiene el botón presionado, conectar ese lado del teclado a la PC
+   - Soltar el botón
+
+4. **Flashear**:
+
+   - La PC detectará una nueva unidad de almacenamiento (RP2040)
+   - Arrastrar el archivo `.uf2` dentro de esa unidad
+   - El dispositivo se reiniciará automáticamente
+
+5. **Repetir** el procedimiento para la otra mitad del teclado.
+
+6. **Conectar** el cable TRRS entre ambas mitades y el USB a la PC.
+
+## Usar con Vial
+
+Una vez flasheado el firmware, puede configurar el teclado usando [Vial](https://get.vial.today/):
+
+1. Descargar e instalar Vial desde https://get.vial.today/
+2. Conectar el teclado
+3. Abrir Vial - debería detectar automáticamente el teclado
+4. Configurar las capas y teclas según sus preferencias
+
+## Notas técnicas
+
+- **Microcontrolador**: RP2040
+- **Keymap**: Vial (4 capas dinámicas configurables)
+- **Features**: OLED, RGB Matrix
+- **Tapping term**: 180ms
+- **Vial UID**: `{0x3B, 0x6B, 0xA0, 0x29, 0x80, 0x56, 0xED, 0xD1}`
+- **Unlock combo**: Fila 0, columnas 0 y 1
