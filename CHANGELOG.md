@@ -2,12 +2,21 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
-### [2.0.0](https://github.com/DerivadaDX/corne-keyboard-firmware/compare/v1.0.0...v2.0.0) (2025-12-05)
+## [2.1.0](https://github.com/DerivadaDX/corne-keyboard-firmware/compare/v2.0.0...v2.1.0) (2025-12-11)
 
-### Breaking Changes
 
-- **crkbd:** migración de via a vial
+### Features
 
-### [1.0.0](https://github.com/DerivadaDX/corne-keyboard-firmware/compare/v0.0.0...v1.0.0) (2025-12-05)
+* **keymap:** reubicación de KC_LCTL, KC_LSFT y QK_BOOT ([ea92734](https://github.com/DerivadaDX/corne-keyboard-firmware/commit/ea927349643f148b0555f3451674f8bb6a2f8838))
 
-Primera versión del firmware, con la que vino el teclado. Tiene instalado Via.
+## [2.0.0](https://github.com/DerivadaDX/corne-keyboard-firmware/compare/v1.0.0...v2.0.0) (2025-12-05)
+
+
+### ⚠ BREAKING CHANGES
+
+* **crkbd:** migración de via a vial ([ecdfae5](hhttps://github.com/DerivadaDX/corne-keyboard-firmware/commit/ecdfae5b649207459c8ca1c4e548dad8b53bfca5))
+
+## [1.0.0](https://github.com/DerivadaDX/corne-keyboard-firmware/compare/v0.0.0...v1.0.0) (2025-12-05)
+
+
+Primera versión del firmware, con la que vino el teclado. Tiene instalado Via. ([ca51510](https://github.com/DerivadaDX/corne-keyboard-firmware/commit/ca5151002903067f87066e5a2079284b2de172af))
