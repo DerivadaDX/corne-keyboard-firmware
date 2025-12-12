@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [2.2.0](https://github.com/DerivadaDX/corne-keyboard-firmware/compare/v2.1.0...v2.2.0) (2025-12-12)
+
+
+### Features
+
+* **keymaps:** actualización de layout ([5ea035a](https://github.com/DerivadaDX/corne-keyboard-firmware/commit/5ea035aa2000521287e185dae7f0f2ce7a4ba18e))
+
 ## [2.1.0](https://github.com/DerivadaDX/corne-keyboard-firmware/compare/v2.0.0...v2.1.0) (2025-12-11)
 
 
