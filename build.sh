@@ -18,7 +18,7 @@ fi
 
 # Directorio de vial-qmk
 PROJECT_ROOT="$(cd "$(dirname "$0")" && pwd)"
-VIAL_QMK_DIR="/home/derivadadx/Desarrollo/DerivadaDX/vial-qmk/"
+VIAL_QMK_DIR="/home/derivadadx/Desarrollo/vial-kb/vial-qmk/"
 
 if [[ ! -d "$VIAL_QMK_DIR" ]]; then
   echo "Error: vial-qmk no encontrado en $VIAL_QMK_DIR" >&2
