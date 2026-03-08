@@ -45,8 +45,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
   //|--------+--------+--------+--------+--------+--------|                    |--------+--------+--------+--------+--------+--------|
       KC_LCTL, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                      KC_HOME, KC_PGDN, KC_PGUP,  KC_END, XXXXXXX,  KC_DEL,
   //|--------+--------+--------+--------+--------+--------+--------|  |--------+--------+--------+--------+--------+--------+--------|
-                                          KC_LALT, _______,  KC_SPC,     KC_ENT,       _______, KC_RALT
-                                      //`--------------------------'  `--------------------------------'
+                                          KC_LALT, _______,  KC_SPC,     KC_ENT, _______, KC_RALT
+                                      //`--------------------------'  `--------------------------'
   ),
 
   [2] = LAYOUT_split_3x6_3(
@@ -57,20 +57,20 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
   //|--------+--------+--------+--------+--------+--------|                    |--------+--------+--------+--------+--------+--------|
       KC_LCTL, KC_NUBS,  KC_GRT, XXXXXXX, XXXXXXX, XXXXXXX,                      XXXXXXX,  KC_GRV, KC_RBRC, KC_VIRG, XXXXXXX,  KC_DEL,
   //|--------+--------+--------+--------+--------+--------+--------|  |--------+--------+--------+--------+--------+--------+--------|
-                                          KC_LALT, _______,  KC_SPC,     KC_ENT,       _______, KC_RALT
-                                      //`--------------------------'  `--------------------------------'
+                                          KC_LALT, _______,  KC_SPC,     KC_ENT, _______, KC_RALT
+                                      //`--------------------------'  `--------------------------'
   ),
 
   [3] = LAYOUT_split_3x6_3(
   //,-----------------------------------------------------.                    ,-----------------------------------------------------.
-       KC_TAB, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, RGB_TOG,                      KC_PMNS, KC_KP_7, KC_KP_8, KC_KP_9, KC_PPLS, KC_BSPC,
+       KC_TAB,  KC_ESC, XXXXXXX, XXXXXXX, XXXXXXX, RGB_TOG,                      KC_KP_7, KC_KP_8, KC_KP_9, KC_PSLS, KC_PAST, KC_BSPC,
   //|--------+--------+--------+--------+--------+--------|                    |--------+--------+--------+--------+--------+--------|
-      KC_LSFT, RGB_HUI, RGB_SAI, RGB_VAI, RGB_SPI, RGB_MOD,                      KC_PSLS, KC_KP_4, KC_KP_5, KC_KP_6, KC_PAST, KC_PENT,
+      KC_LSFT, RGB_HUI, RGB_SAI, RGB_VAI, RGB_SPI, RGB_MOD,                      KC_KP_4, KC_KP_5, KC_KP_6, KC_PMNS, KC_PPLS, KC_PENT,
   //|--------+--------+--------+--------+--------+--------|                    |--------+--------+--------+--------+--------+--------|
-      KC_LCTL, RGB_HUD, RGB_SAD, RGB_VAD, RGB_SPD,RGB_RMOD,                      KC_KP_0, KC_KP_1, KC_KP_2, KC_KP_3, KC_PDOT,  KC_DEL,
+      KC_LCTL, RGB_HUD, RGB_SAD, RGB_VAD, RGB_SPD,RGB_RMOD,                      KC_KP_1, KC_KP_2, KC_KP_3, KC_PCMM, KC_PDOT,  KC_DEL,
   //|--------+--------+--------+--------+--------+--------+--------|  |--------+--------+--------+--------+--------+--------+--------|
-                                          KC_LALT, _______,  KC_SPC,     KC_ENT,       _______, KC_RALT
-                                      //`--------------------------'  `--------------------------------'
+                                          KC_LALT, _______,  KC_SPC,     KC_ENT, _______, KC_KP_0
+                                      //`--------------------------'  `--------------------------'
   )
 };
 
