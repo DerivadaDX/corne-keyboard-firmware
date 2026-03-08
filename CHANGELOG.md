@@ -2,6 +2,20 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [2.4.0](https://github.com/DerivadaDX/corne-keyboard-firmware/compare/v2.3.0...v2.4.0) (2026-03-08)
+
+
+### Features
+
+* **keymap:** actualización de layout del teclado numérico ([b5863e6](https://github.com/DerivadaDX/corne-keyboard-firmware/commit/b5863e6929f6b86c99be6de1ee83d79022e1503c))
+* **keymap:** asignación de nuevas teclas en capa 1 y 2. ([1a48ff2](https://github.com/DerivadaDX/corne-keyboard-firmware/commit/1a48ff20eb6c21c336308f0eba96ccb37889e59e))
+* **keymap:** reemplazo de KC_RALT por KC_ESC ([75f1924](https://github.com/DerivadaDX/corne-keyboard-firmware/commit/75f1924923ba1821f9c45166b5d523ccc57bfb64))
+
+
+### Bug Fixes
+
+* **build:** se corrige ruta de VIAL_QMK_DIR ([dd216b9](https://github.com/DerivadaDX/corne-keyboard-firmware/commit/dd216b99eaf925cc081131a7be219625c705f4c4))
+
 ## [2.3.0](https://github.com/DerivadaDX/corne-keyboard-firmware/compare/v2.2.0...v2.3.0) (2026-01-04)
 
 
