@@ -29,6 +29,8 @@ make git-submodules
 
 ### Configurar QMK
 
+Vuelve al directorio raíz de este repositorio (`corne-keyboard-firmware`) y ejecuta:
+
 ```bash
 conda env create -f qmk-environment.yml
 conda activate qmk
