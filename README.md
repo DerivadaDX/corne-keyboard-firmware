@@ -22,8 +22,8 @@ sudo apt install pipx git make gcc-arm-none-eabi binutils-arm-none-eabi libnewli
 ### Clonar Vial-QMK
 
 ```bash
-git clone https://github.com/vial-kb/vial-qmk.git ~/Desarrollo/DerivadaDX/vial-qmk
-cd ~/Desarrollo/DerivadaDX/vial-qmk
+git clone https://github.com/vial-kb/vial-qmk.git ~/Desarrollo/vial-kb/vial-qmk
+cd ~/Desarrollo/vial-kb/vial-qmk
 make git-submodules
 ```
 
@@ -47,7 +47,7 @@ make build
 El script `build.sh`:
 
 1. Activa el ambiente conda `qmk`
-2. Copia automáticamente las fuentes de `./crkbd` a `~/Desarrollo/DerivadaDX/vial-qmk/keyboards/crkbd`
+2. Copia automáticamente las fuentes de `./crkbd` a `~/Desarrollo/vial-kb/vial-qmk/keyboards/crkbd`
 3. Compila el firmware con `make crkbd/r2g:vial`
 4. Mueve el archivo `.uf2` resultante a `./.build/`
 5. Limpia y restaura el repositorio vial-qmk
