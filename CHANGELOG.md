@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.5.0](https://github.com/DerivadaDX/corne-keyboard-firmware/compare/v2.4.0...v2.5.0) (2026-12-01)
+
+### Features
+
+* **keymap:** asignación de nuevas teclas en capa 1 ([d8bc459](https://github.com/DerivadaDX/corne-keyboard-firmware/commit/d8bc4591ed7ff4f45ce2ae7b4f60d1d16e596a95))
+* **keymap:** asignación de tecla nueva en capa 1 ([31d17ff](https://github.com/DerivadaDX/corne-keyboard-firmware/commit/31d17ff4c4868e547ea474e5f30b4d55cd42c49f))
+* **keymap:** remoción de teclas para control de luz en capa 3 ([e383dbd](https://github.com/DerivadaDX/corne-keyboard-firmware/commit/e383dbd88f7d4539141b24c4aed8b9cccf8b3019))
+* **tooling:** se agregó la publicación de firmware con make release ([78ba63f](https://github.com/DerivadaDX/corne-keyboard-firmware/commit/78ba63f31a81073570e8f0846b0f4a560d8fcd41))
+
 ## [2.4.0](https://github.com/DerivadaDX/corne-keyboard-firmware/compare/v2.3.0...v2.4.0) (2026-03-08)
 
 
