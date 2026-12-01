@@ -16,8 +16,11 @@ RP2040.
 ### Instalar dependencias del sistema
 
 ```bash
-sudo apt install pipx git make gcc-arm-none-eabi binutils-arm-none-eabi libnewlib-arm-none-eabi
+sudo apt install git make zsh rsync gcc-arm-none-eabi binutils-arm-none-eabi libnewlib-arm-none-eabi
 ```
+
+Instala Conda (por ejemplo, mediante [Miniforge](https://github.com/conda-forge/miniforge)) y asegúrate de que el
+comando `conda` esté disponible en el `PATH` antes de compilar.
 
 ### Clonar Vial-QMK
 
