@@ -57,6 +57,22 @@ El script `build.sh`:
 4. Mueve el archivo `.uf2` resultante a `./.build/`
 5. Limpia y restaura el repositorio vial-qmk
 
+## Publicar un release
+
+Desde `main`, con el árbol de trabajo limpio, Node.js/npm disponibles, `gh` autenticado y una copia limpia de
+Vial-QMK, ejecuta:
+
+```bash
+make release
+```
+
+Este comando compila el firmware, actualiza `CHANGELOG.md`, crea el commit y el tag de versión, los sube a
+`origin` en un push atómico y publica un GitHub Release con las notas del changelog y el archivo
+`.build/crkbd_r2g_vial.uf2` adjunto. `make version` solo actualiza el changelog, sin crear un commit ni un tag.
+
+Si falla la publicación después del push, sigue el comando de reintento que imprime el script en lugar de
+volver a ejecutar `make release`.
+
 ## Flashear el firmware
 
 ### Procedimiento de flasheo

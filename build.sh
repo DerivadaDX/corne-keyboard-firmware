@@ -26,6 +26,17 @@ if [[ ! -d "$VIAL_QMK_DIR" ]]; then
   exit 1
 fi
 
+if ! vial_git_prefix="$(git -C "$VIAL_QMK_DIR" rev-parse --show-prefix)" || [[ -n "$vial_git_prefix" ]]; then
+  echo "Error: $VIAL_QMK_DIR no es la raíz de un repositorio Git" >&2
+  exit 1
+fi
+
+vial_status="$(git -C "$VIAL_QMK_DIR" status --porcelain --untracked-files=all --ignore-submodules=none)"
+if [[ -n "$vial_status" ]]; then
+  echo "Error: el repositorio Vial-QMK tiene cambios locales. No se copiaron archivos." >&2
+  exit 1
+fi
+
 echo "Usando Vial-QMK en: $VIAL_QMK_DIR"
 
 # Copiar fuentes al árbol de Vial-QMK antes de compilar
