@@ -8,59 +8,48 @@ RP2040.
 - `crkbd/`: fuentes del teclado para Vial-QMK
   - `keymaps/vial/`: configuración del keymap Vial
   - `r2g/`: definición del hardware (keyboard.json, r2g.c)
-- `build.sh`: script automatizado de compilación
-- `qmk-environment.yml`: ambiente conda para QMK
+- `Dockerfile`: imagen de compilación con QMK CLI, toolchain ARM y Vial-QMK
+- `build.sh`: script de compilación dentro de la imagen
 
 ## Requisitos previos
 
-### Instalar dependencias del sistema
+- `git` y `make`
+- Docker (funciona en modo rootless; no requiere `sudo`)
 
-```bash
-sudo apt install git make zsh rsync gcc-arm-none-eabi binutils-arm-none-eabi libnewlib-arm-none-eabi
-```
-
-Instala Conda (por ejemplo, mediante [Miniforge](https://github.com/conda-forge/miniforge)) y asegúrate de que el
-comando `conda` esté disponible en el `PATH` antes de compilar.
-
-### Clonar Vial-QMK
-
-```bash
-git clone https://github.com/vial-kb/vial-qmk.git ~/Desarrollo/vial-kb/vial-qmk
-cd ~/Desarrollo/vial-kb/vial-qmk
-make git-submodules
-```
-
-### Configurar QMK
-
-Vuelve al directorio raíz de este repositorio (`corne-keyboard-firmware`) y ejecuta:
-
-```bash
-conda env create -f qmk-environment.yml
-conda activate qmk
-```
+La compilación no necesita Python, conda, toolchain ARM ni una copia local de Vial-QMK: todo eso está en la imagen.
 
 ## Compilar el firmware
 
-### Usando el script automatizado
-
 ```bash
 make build
-# o directamente:
-./build.sh
 ```
 
-El script `build.sh`:
+Si la imagen no existe, `make build` la crea primero con `make image`. Esa primera vez descarga la imagen base
+`ghcr.io/qmk/qmk_cli` y clona Vial-QMK con sus submódulos, por lo que tarda varios minutos y ocupa algunos GB.
+Las compilaciones siguientes reutilizan la imagen.
 
-1. Activa el ambiente conda `qmk`
-2. Copia automáticamente las fuentes de `./crkbd` a `~/Desarrollo/vial-kb/vial-qmk/keyboards/crkbd`
+En cada compilación, un contenedor descartable:
+
+1. Monta `./crkbd` en solo lectura y `./.build` como salida
+2. Copia las fuentes a `keyboards/crkbd` dentro del árbol de Vial-QMK de la imagen
 3. Compila el firmware con `make crkbd/r2g:vial`
-4. Mueve el archivo `.uf2` resultante a `./.build/`
-5. Limpia y restaura el repositorio vial-qmk
+4. Deja el archivo resultante en `.build/crkbd_r2g_vial.uf2`
+
+## Actualizar Vial-QMK
+
+La versión de Vial-QMK está fijada por commit en la variable `VIAL_QMK_REF` del `Makefile`, y la imagen se etiqueta
+como `corne-firmware-builder:<primeros 12 caracteres del commit>`. Para probar otra versión:
+
+```bash
+make build VIAL_QMK_REF=<commit>
+```
+
+Si funciona, actualiza el valor por defecto de `VIAL_QMK_REF` en el `Makefile` y haz commit del cambio. Las imágenes
+de versiones anteriores pueden borrarse con `docker image rm corne-firmware-builder:<tag>`.
 
 ## Publicar un release
 
-Desde `main`, con el árbol de trabajo limpio, Node.js/npm disponibles, `gh` autenticado y una copia limpia de
-Vial-QMK, ejecuta:
+Desde `main`, con el árbol de trabajo limpio, Docker, Node.js/npm disponibles y `gh` autenticado, ejecuta:
 
 ```bash
 make release

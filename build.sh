@@ -1,74 +1,40 @@
-#!/usr/bin/env zsh
+#!/usr/bin/env bash
 set -euo pipefail
 
-# Build Vial-QMK firmware for Corne R2G
-# Requires conda environment with QMK and system ARM toolchain
+# Compila el firmware Vial-QMK del Corne R2G dentro de la imagen Docker.
+# Usar mediante `make build`, que define IMAGE y crea la imagen si falta.
 
 KEYBOARD="crkbd/r2g"
 KEYMAP="vial"
+ARTIFACT="${KEYBOARD//\//_}_${KEYMAP}.uf2"
 
-# Activar ambiente conda
-if command -v conda >/dev/null 2>&1; then
-  eval "$(conda shell.zsh hook)"
-  conda activate qmk
-else
-  echo "Error: conda no está disponible" >&2
-  exit 1
-fi
+: "${IMAGE:?Error: IMAGE no está definida; ejecute make build}"
 
-# Directorio de vial-qmk
 PROJECT_ROOT="$(cd "$(dirname "$0")" && pwd)"
-VIAL_QMK_DIR="/home/derivadadx/Drives/Datos/Desarrollo/vial-kb/vial-qmk/"
+mkdir -p "$PROJECT_ROOT/.build"
+rm -f "$PROJECT_ROOT/.build/$ARTIFACT"
 
-if [[ ! -d "$VIAL_QMK_DIR" ]]; then
-  echo "Error: vial-qmk no encontrado en $VIAL_QMK_DIR" >&2
-  echo "Ejecute: git clone https://github.com/vial-kb/vial-qmk.git" >&2
+echo "Compilando $KEYBOARD:$KEYMAP con la imagen $IMAGE..."
+docker run --rm \
+  --volume "$PROJECT_ROOT/crkbd:/src/crkbd:ro" \
+  --volume "$PROJECT_ROOT/.build:/out" \
+  --env KEYBOARD="$KEYBOARD" \
+  --env KEYMAP="$KEYMAP" \
+  --env ARTIFACT="$ARTIFACT" \
+  "$IMAGE" \
+  bash -euo pipefail -c '
+    cd /vial-qmk
+    mkdir -p keyboards/crkbd/keymaps
+    rm -rf keyboards/crkbd/keymaps/vial keyboards/crkbd/r2g
+    cp -a /src/crkbd/keymaps/vial keyboards/crkbd/keymaps/vial
+    cp -a /src/crkbd/r2g keyboards/crkbd/r2g
+    make "$KEYBOARD:$KEYMAP"
+    cp "$ARTIFACT" /out/
+  '
+
+if [[ ! -s "$PROJECT_ROOT/.build/$ARTIFACT" ]]; then
+  echo "Error: no se generó el firmware .build/$ARTIFACT" >&2
   exit 1
 fi
 
-if ! vial_git_prefix="$(git -C "$VIAL_QMK_DIR" rev-parse --show-prefix)" || [[ -n "$vial_git_prefix" ]]; then
-  echo "Error: $VIAL_QMK_DIR no es la raíz de un repositorio Git" >&2
-  exit 1
-fi
-
-vial_status="$(git -C "$VIAL_QMK_DIR" status --porcelain --untracked-files=all --ignore-submodules=none)"
-if [[ -n "$vial_status" ]]; then
-  echo "Error: el repositorio Vial-QMK tiene cambios locales. No se copiaron archivos." >&2
-  exit 1
-fi
-
-echo "Usando Vial-QMK en: $VIAL_QMK_DIR"
-
-# Copiar fuentes al árbol de Vial-QMK antes de compilar
-mkdir -p "$VIAL_QMK_DIR/keyboards/crkbd/keymaps"
-rsync -a --delete "$PROJECT_ROOT/crkbd/keymaps/vial/" "$VIAL_QMK_DIR/keyboards/crkbd/keymaps/vial/"
-rsync -a --delete "$PROJECT_ROOT/crkbd/r2g/" "$VIAL_QMK_DIR/keyboards/crkbd/r2g/"
-echo "Fuentes copiadas a $VIAL_QMK_DIR/keyboards/crkbd (keymaps/vial y r2g)"
-
-# Cambiar al directorio de vial-qmk y compilar
-cd "$VIAL_QMK_DIR"
-
-# Compilar con make
-echo "Compilando $KEYBOARD:$KEYMAP..."
-make "$KEYBOARD:$KEYMAP"
-
-# Mover el artefacto resultante a ./.build
-artifact="$(ls -1 "${KEYBOARD//\//_}_${KEYMAP}.uf2" 2>/dev/null || true)"
-
-if [[ -n "$artifact" && -f "$artifact" ]]; then
-  mkdir -p "$PROJECT_ROOT/.build"
-  mv -v "$artifact" "$PROJECT_ROOT/.build/"
-  echo "✓ Firmware compilado: $artifact"
-  echo "✓ Movido a $PROJECT_ROOT/.build/"
-else
-  echo "No se encontró artefacto de firmware (.uf2)" >&2
-  echo "Verifique la salida de make." >&2
-  exit 1
-fi
-
-# Limpiar y restaurar el repositorio vial-qmk
-echo "Limpiando y restaurando vial-qmk..."
-cd "$VIAL_QMK_DIR"
-git restore .
-git clean -fd
-echo "✓ vial-qmk limpio y restaurado"
+echo "✓ Firmware compilado: .build/$ARTIFACT"
