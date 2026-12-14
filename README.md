@@ -94,3 +94,20 @@ Una vez flasheado el firmware, se puede configurar el teclado usando [Vial](http
 - **Tapping term**: 180ms
 - **Vial UID**: `{0x3B, 0x6B, 0xA0, 0x29, 0x80, 0x56, 0xED, 0xD1}`
 - **Unlock combo**: Fila 0, columnas 0 y 1
+
+## Licencia y código fuente
+
+El firmware combinado para RP2040 (ARM) se distribuye bajo la [GNU GPL versión 3](LICENSE), sin garantía.
+Los archivos que indican GPL versión 2 o posterior conservan esa opción. Para el binario se aplica la versión 3
+porque incluye ChibiOS/RT, según las
+[directrices de QMK para ARM](https://github.com/vial-kb/vial-qmk/blob/dd43959ae5c08d8a28d38a1acf7b04e86b14a344/docs/hardware_keyboard_guidelines.md#license).
+
+Esta adaptación del teclado Corne se basa en [QMK](https://github.com/qmk/qmk_firmware) y
+[Vial-QMK](https://github.com/vial-kb/vial-qmk). Se conservan los avisos de @foostan, Drashna Jaelre (@drashna)
+y Elliot Powell (@e11i0t23). Las dependencias mantienen sus licencias y atribuciones respectivas.
+
+En [Releases](https://github.com/DerivadaDX/corne-keyboard-firmware/releases), junto a cada UF2 de las versiones
+`v2.1.0`, `v2.2.0`, `v2.3.0` y `v2.5.0`, descargar `corne-<versión>-source.zip` o
+`corne-<versión>-source.tar.gz`. Ambos formatos contienen las mismas fuentes, dependencias, licencias e
+instrucciones para verificar el SHA-256. Los archivos «Source code» generados por GitHub solo contienen el
+repositorio de la etiqueta, sin las dependencias de compilación.
