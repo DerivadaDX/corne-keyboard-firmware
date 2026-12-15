@@ -12,7 +12,7 @@ build source:
 	@bash tools/build.sh $@
 
 version:
-	npx commit-and-tag-version --skip.commit=true --skip.tag=true
+	bash tools/version.sh
 
 release:
 	bash tools/release.sh

@@ -85,6 +85,16 @@ fuentes extraídas en un contenedor sin red y comprueba el UF2 completo. Para ve
 descargado, ejecutar `sha256sum -c firmware.sha256` con ese UF2 junto al manifiesto antes de reconstruir.
 Las versiones históricas tienen instrucciones propias en su `README.md`.
 
+## Versionado
+
+Solo los cambios en el firmware justifican una nueva versión. Los cambios en las herramientas,
+la documentación o el proceso de publicación no afectan la versión. [`.versionrc.json`](.versionrc.json)
+define qué tipos de commit aparecen en el changelog.
+
+`tools/version.sh` analiza los títulos de los commits desde el último tag de versión y determina
+el incremento que corresponde. `make release` lo consulta antes de compilar y se detiene si no hay
+cambios que justifiquen una nueva versión.
+
 ## Publicar un release
 
 Desde `main`, con el árbol de trabajo limpio, Docker, Node.js/npm disponibles y `gh` autenticado, ejecutar:

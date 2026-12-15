@@ -27,8 +27,7 @@ verify_release_history() {
     fail "La rama main está atrasada o diverge de origin/main. Se deben integrar los cambios remotos antes de continuar"
 
   [[ -z "$(git tag --points-at HEAD --list 'v*')" ]] || fail "El commit actual ya tiene un tag de versión"
-  git describe --tags --abbrev=0 --match 'v[0-9]*' HEAD >/dev/null 2>&1 ||
-    fail "No se encontró un tag de versión anterior en el historial de la rama"
+  bash tools/version.sh --check
 }
 
 build_firmware_and_sources() {
