@@ -1,14 +1,15 @@
-.PHONY: image version build release
+.PHONY: image version build source release
 
 VIAL_QMK_REF ?= dd43959ae5c08d8a28d38a1acf7b04e86b14a344
 IMAGE ?= corne-firmware-builder:$(shell printf '%.12s' '$(VIAL_QMK_REF)')
+export IMAGE VIAL_QMK_REF TAG
 
 image:
 	docker build --build-arg VIAL_QMK_REF=$(VIAL_QMK_REF) -t $(IMAGE) .
 
-build:
+build source:
 	@docker image inspect $(IMAGE) >/dev/null 2>&1 || $(MAKE) image
-	IMAGE=$(IMAGE) ./build.sh
+	@bash tools/build.sh $@
 
 version:
 	npx commit-and-tag-version --skip.commit=true --skip.tag=true
