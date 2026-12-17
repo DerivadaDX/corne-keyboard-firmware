@@ -1,4 +1,9 @@
-# Corne Keyboard Firmware
+<h1 align="center">Corne Keyboard Firmware</h1>
+
+<p align="center">
+  <a href="https://github.com/DerivadaDX/corne-keyboard-firmware/releases/latest"><img src="https://img.shields.io/github/v/release/DerivadaDX/corne-keyboard-firmware" alt="Release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/DerivadaDX/corne-keyboard-firmware" alt="Licencia GPL-3.0"></a>
+</p>
 
 Este repositorio contiene la configuración y firmware QMK + Vial para el teclado Corne (crkbd) con microcontrolador
 RP2040.
