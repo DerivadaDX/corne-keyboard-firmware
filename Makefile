@@ -1,4 +1,4 @@
-.PHONY: image version build source release
+.PHONY: image version build source release diagrams
 
 VIAL_QMK_REF ?= dd43959ae5c08d8a28d38a1acf7b04e86b14a344
 IMAGE ?= corne-firmware-builder:$(shell printf '%.12s' '$(VIAL_QMK_REF)')
@@ -16,3 +16,6 @@ version:
 
 release:
 	bash tools/release.sh
+
+diagrams:
+	python3 tools/generate-keymap-diagrams.py

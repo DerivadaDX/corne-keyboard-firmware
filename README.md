@@ -8,14 +8,65 @@
 Este repositorio contiene la configuración y firmware QMK + Vial para el teclado Corne (crkbd) con microcontrolador
 RP2040.
 
+<p align="center">
+  <img src="docs/corne.webp" width="800" alt="Teclado Corne dividido en dos mitades, con teclas negras y detalles en rosa a la izquierda y celeste a la derecha">
+</p>
+
+## Distribución de teclas
+
+Los diagramas muestran las asignaciones del [firmware](crkbd/keymaps/vial/keymap.c) con la distribución
+**Español (Latinoamérica)** seleccionada en el sistema operativo.
+
+**Leyenda:** las teclas rosas son modificadores y las celestes cambian de capa. El azul oscuro con una flecha
+hacia abajo indica qué teclas se mantienen presionadas. El borde discontinuo indica que se conserva la función
+de la capa inferior. Las teclas grises están inactivas y `KP` identifica el teclado numérico.
+
+### Base
+
+Se usa la distribución QWERTY con `Ñ`. Para cambiar de capa, se mantiene presionada `Lower`, `Raise` o ambas.
+
+![Capa base del Corne con Tab a la izquierda y las teclas de pulgar Lower y Raise, que juntas activan Adjust](docs/layer-0.svg)
+
+### Lower
+
+Al mantener presionada `Lower`, se accede a los números, las flechas y las teclas de navegación.
+
+![Capa Lower con los números del 1 al 0 en la fila superior y las flechas y las teclas de navegación a la derecha](docs/layer-1.svg)
+
+### Raise
+
+Al mantener presionada `Raise`, se accede a las teclas de función y los símbolos. `F6` y `F7` se dejaron
+sin asignar intencionalmente.
+
+![Capa Raise con F1 a F5 y F8 a F12 a la izquierda y símbolos como los signos de interrogación y las llaves a la derecha](docs/layer-2.svg)
+
+### Adjust
+
+Al mantener presionadas `Lower` y `Raise` al mismo tiempo, se puede encender o apagar la iluminación RGB
+y usar el teclado numérico.
+
+![Capa Adjust con el control RGB a la izquierda y el teclado numérico a la derecha, con el cero en el pulgar derecho](docs/layer-3.svg)
+
+### Regenerar los diagramas
+
+Se requiere Python 3.10 o posterior, sin paquetes adicionales. Desde la raíz del repositorio, ejecutar:
+
+```bash
+make diagrams
+```
+
+El [generador](tools/generate-keymap-diagrams.py) actualiza los cuatro SVG de `docs/` a partir de `keymap.c`,
+`keyboard.json` y `vial.json`. Los cambios realizados en Vial quedan fuera de los diagramas.
+
 ## Estructura del repositorio
 
 - `crkbd/`: fuentes del teclado para Vial-QMK
   - `keymaps/vial/`: configuración del keymap Vial
   - `r2g/`: definición del hardware (keyboard.json, r2g.c)
+- `docs/`: foto del teclado y diagramas de las capas
 - `Dockerfile`: imagen de compilación con QMK CLI, toolchain ARM y Vial-QMK
-- `Makefile`: comandos de compilación, empaquetado y publicación
-- `tools/`: scripts de compilación, recopilación de fuentes, empaquetado, reconstrucción y release
+- `Makefile`: comandos de compilación, empaquetado, publicación y generación de diagramas
+- `tools/`: scripts de compilación, recopilación de fuentes, empaquetado, reconstrucción, release y generación de diagramas
   - `README-source.md`: instrucciones que se distribuyen junto a las fuentes
 - `.build/`: resultados y caché local, fuera del control de versiones
 
@@ -147,6 +198,18 @@ Una vez flasheado el firmware, se puede configurar el teclado usando [Vial](http
 2. Conectar el teclado
 3. Abrir Vial - debería detectar automáticamente el teclado
 4. Configurar las capas y teclas según las preferencias
+
+### Configurar Tab y AltGr con Tap Dance
+
+Por defecto, el firmware solo asigna `Tab` a la tecla superior izquierda de la capa base. Para usar esa misma
+tecla como `AltGr` al mantenerla presionada, se requiere una configuración manual en Vial:
+
+1. En **Tap Dances**, seleccionar una entrada libre.
+2. Asignar `Tab` a **On tap** y `Alt` derecho (`AltGr`) a **On hold**. Guardar con **Save**.
+3. En **Keymap**, seleccionar la tecla `Tab` de la capa base y asignarle la entrada guardada desde **Tap Dance**.
+
+Con la distribución **Español (Latinoamérica)**, para escribir `@` se mantiene presionada la tecla configurada
+y se pulsa `Q`. Una pulsación breve sigue enviando `Tab`.
 
 ## Notas técnicas
 

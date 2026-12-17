@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="539" viewBox="-6 42 1200 539"
+     role="img" aria-labelledby="title" aria-describedby="description" lang="es"
+     font-family="DejaVu Sans, sans-serif" font-weight="bold" text-anchor="middle" fill="#202d43">
+  <title id="title">Corne: capa base</title>
+  <desc id="description">Mantén presionada la tecla Lower o Raise para activar la capa correspondiente. Mantén ambas presionadas al mismo tiempo para activar la capa Adjust.</desc>
+  <g fill="#edf1f6" stroke="#c6cfdd" stroke-width="1.5">
+    <path d="M28 114 Q28 90 52 90 H161 C182 90 180 72 201 72 H239 C257 72 257 63 275 63 H301 C319 63 319 72 337 72 H383 C401 72 401 81 419 81 H452 Q476 81 476 105 V274 Q476 290 490 298 L539 326 Q560 338 548 359 L507 430 Q495 451 474 439 L423 410 Q412 404 400 401 L357 390 Q346 387 335 387 H304 Q280 387 280 363 V319 Q280 304 265 304 H201 C180 304 182 322 161 322 H52 Q28 322 28 298 Z"/>
+    <path transform="translate(1188 0) scale(-1 1)" d="M28 114 Q28 90 52 90 H161 C182 90 180 72 201 72 H239 C257 72 257 63 275 63 H301 C319 63 319 72 337 72 H383 C401 72 401 81 419 81 H452 Q476 81 476 105 V274 Q476 290 490 298 L539 326 Q560 338 548 359 L507 430 Q495 451 474 439 L423 410 Q412 404 400 401 L357 390 Q346 387 335 387 H304 Q280 387 280 363 V319 Q280 304 265 304 H201 C180 304 182 322 161 322 H52 Q28 322 28 298 Z"/>
+  </g>
+  <g transform="translate(288 108)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">E</text>
+  </g>
+  <g transform="translate(900 108)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">I</text>
+  </g>
+  <g transform="translate(216 117)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">W</text>
+  </g>
+  <g transform="translate(360 117)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">R</text>
+  </g>
+  <g transform="translate(828 117)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">U</text>
+  </g>
+  <g transform="translate(972 117)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">O</text>
+  </g>
+  <g transform="translate(432 126)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">T</text>
+  </g>
+  <g transform="translate(756 126)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">Y</text>
+  </g>
+  <g transform="translate(72 135)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="4" font-size="16">Tab</text>
+  </g>
+  <g transform="translate(144 135)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">Q</text>
+  </g>
+  <g transform="translate(1044 135)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">P</text>
+  </g>
+  <g transform="translate(1116 135)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="4" font-size="16">Bksp</text>
+  </g>
+  <g transform="translate(288 180)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">D</text>
+  </g>
+  <g transform="translate(900 180)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">K</text>
+  </g>
+  <g transform="translate(216 189)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">S</text>
+  </g>
+  <g transform="translate(360 189)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">F</text>
+  </g>
+  <g transform="translate(828 189)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">J</text>
+  </g>
+  <g transform="translate(972 189)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">L</text>
+  </g>
+  <g transform="translate(432 198)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">G</text>
+  </g>
+  <g transform="translate(756 198)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">H</text>
+  </g>
+  <g transform="translate(72 207)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#dfabc2"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffdaea" stroke="#dfabc2"/>
+    <text y="3" font-size="14">Shift</text>
+  </g>
+  <g transform="translate(144 207)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">A</text>
+  </g>
+  <g transform="translate(1044 207)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">Ñ</text>
+  </g>
+  <g transform="translate(1116 207)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="14" font-size="24">´</text>
+  </g>
+  <g transform="translate(288 252)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">C</text>
+  </g>
+  <g transform="translate(900 252)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="-2" font-size="24">,</text>
+  </g>
+  <g transform="translate(216 261)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">X</text>
+  </g>
+  <g transform="translate(360 261)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">V</text>
+  </g>
+  <g transform="translate(828 261)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">M</text>
+  </g>
+  <g transform="translate(972 261)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="-2" font-size="24">.</text>
+  </g>
+  <g transform="translate(432 270)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">B</text>
+  </g>
+  <g transform="translate(756 270)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">N</text>
+  </g>
+  <g transform="translate(72 279)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#dfabc2"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffdaea" stroke="#dfabc2"/>
+    <text y="4" font-size="16">Ctrl</text>
+  </g>
+  <g transform="translate(144 279)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">Z</text>
+  </g>
+  <g transform="translate(1044 279)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">-</text>
+  </g>
+  <g transform="translate(1116 279)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="4" font-size="16">Del</text>
+  </g>
+  <g transform="translate(324 342)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#dfabc2"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffdaea" stroke="#dfabc2"/>
+    <text y="4" font-size="16">Alt</text>
+  </g>
+  <g transform="translate(864 342)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="4" font-size="16">Esc</text>
+  </g>
+  <g transform="rotate(15 324 655.2) translate(324 342)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#97bfdf"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#cdeaff" stroke="#97bfdf"/>
+    <text y="3" font-size="14">Lower</text>
+  </g>
+  <g transform="rotate(30 388.8 669.6) translate(324 360)">
+    <rect x="-31" y="-47" width="62" height="96" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-50" width="62" height="96" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="3" font-size="14">Space</text>
+  </g>
+  <g transform="rotate(-30 799.2 669.6) translate(864 360)">
+    <rect x="-31" y="-47" width="62" height="96" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-50" width="62" height="96" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="3" font-size="14">Enter</text>
+  </g>
+  <g transform="rotate(-15 864 655.2) translate(864 342)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#97bfdf"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#cdeaff" stroke="#97bfdf"/>
+    <text y="3" font-size="14">Raise</text>
+  </g>
+  <g stroke="#3786c6" stroke-width="2.5" stroke-linecap="round" fill="none">
+    <circle cx="401" cy="368" r="3" fill="#3786c6"/>
+    <circle cx="787" cy="368" r="3" fill="#3786c6"/>
+    <path d="M401 368V450 Q401 466 417 466 H771 Q787 466 787 450 V368"/>
+    <path d="M594 466V504 M586 496L594 504L602 496"/>
+    <circle cx="594" cy="466" r="14" fill="#e0f1ff"/>
+    <path d="M588 466H600 M594 460V472" stroke="#205784"/>
+  </g>
+  <rect x="536" y="514" width="116" height="40" rx="20" fill="#e0f1ff" stroke="#97bfdf"/>
+  <text x="594" y="541" font-size="20" fill="#194c76">Adjust</text>
+</svg>

@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="422" viewBox="-6 42 1200 422"
+     role="img" aria-labelledby="title" aria-describedby="description" lang="es"
+     font-family="DejaVu Sans, sans-serif" font-weight="bold" text-anchor="middle" fill="#202d43">
+  <title id="title">Corne: capa Raise</title>
+  <desc id="description">Mantén presionada Raise para acceder a las teclas de función y los símbolos. Los acentos grave y circunflejo son teclas muertas.</desc>
+  <g fill="#edf1f6" stroke="#c6cfdd" stroke-width="1.5">
+    <path d="M28 114 Q28 90 52 90 H161 C182 90 180 72 201 72 H239 C257 72 257 63 275 63 H301 C319 63 319 72 337 72 H383 C401 72 401 81 419 81 H452 Q476 81 476 105 V274 Q476 290 490 298 L539 326 Q560 338 548 359 L507 430 Q495 451 474 439 L423 410 Q412 404 400 401 L357 390 Q346 387 335 387 H304 Q280 387 280 363 V319 Q280 304 265 304 H201 C180 304 182 322 161 322 H52 Q28 322 28 298 Z"/>
+    <path transform="translate(1188 0) scale(-1 1)" d="M28 114 Q28 90 52 90 H161 C182 90 180 72 201 72 H239 C257 72 257 63 275 63 H301 C319 63 319 72 337 72 H383 C401 72 401 81 419 81 H452 Q476 81 476 105 V274 Q476 290 490 298 L539 326 Q560 338 548 359 L507 430 Q495 451 474 439 L423 410 Q412 404 400 401 L357 390 Q346 387 335 387 H304 Q280 387 280 363 V319 Q280 304 265 304 H201 C180 304 182 322 161 322 H52 Q28 322 28 298 Z"/>
+  </g>
+  <g transform="translate(288 108)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="4" font-size="16">F3</text>
+  </g>
+  <g transform="translate(900 108)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">¿</text>
+  </g>
+  <g transform="translate(216 117)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="4" font-size="16">F2</text>
+  </g>
+  <g transform="translate(360 117)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="4" font-size="16">F4</text>
+  </g>
+  <g transform="translate(828 117)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="12" font-size="24">'</text>
+  </g>
+  <g transform="translate(972 117)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="14" font-size="24">`</text>
+  </g>
+  <g transform="translate(432 126)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="4" font-size="16">F5</text>
+  </g>
+  <g transform="translate(756 126)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">?</text>
+  </g>
+  <g transform="translate(72 135)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="4" font-size="16">Tab</text>
+  </g>
+  <g transform="translate(144 135)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="4" font-size="16">F1</text>
+  </g>
+  <g transform="translate(1044 135)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#dbe1e9" stroke="#c6cfdd"/>
+  </g>
+  <g transform="translate(1116 135)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="4" font-size="16">Bksp</text>
+  </g>
+  <g transform="translate(288 180)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="4" font-size="16">F10</text>
+  </g>
+  <g transform="translate(900 180)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">}</text>
+  </g>
+  <g transform="translate(216 189)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="4" font-size="16">F9</text>
+  </g>
+  <g transform="translate(360 189)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="4" font-size="16">F11</text>
+  </g>
+  <g transform="translate(828 189)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">{</text>
+  </g>
+  <g transform="translate(972 189)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">\</text>
+  </g>
+  <g transform="translate(432 198)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="4" font-size="16">F12</text>
+  </g>
+  <g transform="translate(756 198)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="11" font-size="24">^</text>
+  </g>
+  <g transform="translate(72 207)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#dfabc2"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffdaea" stroke="#dfabc2"/>
+    <text y="3" font-size="14">Shift</text>
+  </g>
+  <g transform="translate(144 207)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="4" font-size="16">F8</text>
+  </g>
+  <g transform="translate(1044 207)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#dbe1e9" stroke="#c6cfdd"/>
+  </g>
+  <g transform="translate(1116 207)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#dbe1e9" stroke="#c6cfdd"/>
+  </g>
+  <g transform="translate(288 252)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#dbe1e9" stroke="#c6cfdd"/>
+  </g>
+  <g transform="translate(900 252)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">+</text>
+  </g>
+  <g transform="translate(216 261)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#dbe1e9" stroke="#c6cfdd"/>
+  </g>
+  <g transform="translate(360 261)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#dbe1e9" stroke="#c6cfdd"/>
+  </g>
+  <g transform="translate(828 261)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">|</text>
+  </g>
+  <g transform="translate(972 261)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">~</text>
+  </g>
+  <g transform="translate(432 270)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">&gt;</text>
+  </g>
+  <g transform="translate(756 270)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">¬</text>
+  </g>
+  <g transform="translate(72 279)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#dfabc2"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffdaea" stroke="#dfabc2"/>
+    <text y="4" font-size="16">Ctrl</text>
+  </g>
+  <g transform="translate(144 279)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="6" font-size="24">&lt;</text>
+  </g>
+  <g transform="translate(1044 279)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#dbe1e9" stroke="#c6cfdd"/>
+  </g>
+  <g transform="translate(1116 279)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="4" font-size="16">Del</text>
+  </g>
+  <g transform="translate(324 342)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#dfabc2"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffdaea" stroke="#dfabc2"/>
+    <text y="4" font-size="16">Alt</text>
+  </g>
+  <g transform="translate(864 342)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="4" font-size="16">Esc</text>
+  </g>
+  <g transform="rotate(15 324 655.2) translate(324 342)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#97bfdf"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#cdeaff" stroke="#97bfdf"/>
+    <g fill="#256394">
+      <rect x="-28" y="-29" width="56" height="54" rx="7" fill="none" stroke="#256394" stroke-dasharray="4 3"/>
+      <text y="3" font-size="13">Lower</text>
+    </g>
+  </g>
+  <g transform="rotate(30 388.8 669.6) translate(324 360)">
+    <rect x="-31" y="-47" width="62" height="96" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-50" width="62" height="96" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="3" font-size="14">Space</text>
+  </g>
+  <g transform="rotate(-30 799.2 669.6) translate(864 360)">
+    <rect x="-31" y="-47" width="62" height="96" rx="10" fill="#c6cfdd"/>
+    <rect x="-31" y="-50" width="62" height="96" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="3" font-size="14">Enter</text>
+  </g>
+  <g transform="rotate(-15 864 655.2) translate(864 342)">
+    <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#97bfdf"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#256394" stroke="#97bfdf"/>
+    <g fill="#ffffff">
+      <rect x="-28" y="-29" width="56" height="54" rx="7" fill="none" stroke="#ffffff" stroke-dasharray="4 3"/>
+      <text y="-1" font-size="13">Raise</text><path d="M-6 10L0 16L6 10" fill="none" stroke="white" stroke-width="3"/>
+    </g>
+  </g>
+</svg>
