@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+    paths: &ci_paths
+      - 'tools/*.sh'
+      - Makefile
+      - tools/generate-keymap-diagrams.py
+      - crkbd/keymaps/vial/keymap.c
+      - crkbd/keymaps/vial/vial.json
+      - crkbd/r2g/keyboard.json
+      - 'docs/layer-*.svg'
+      - .github/workflows/ci.yml
+  push:
+    branches: [main]
+    paths: *ci_paths
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: ShellCheck
+        run: make lint
+      - name: Check diagram sync
+        run: |
+          make diagrams
+          changes=$(git status --porcelain --untracked-files=all -- 'docs/layer-*.svg')
+          if [[ -n "$changes" ]]; then
+            echo "Run make diagrams and commit the updated SVGs:"
+            echo "$changes"
+            exit 1
+          fi

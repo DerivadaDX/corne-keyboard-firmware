@@ -22,7 +22,7 @@ determine_increment() {
     elif [[ ${BASH_REMATCH[1]} == feat ]]; then
       increment=minor
     elif [[ -z $increment ]]; then
-      increment=patch
+      increment='patch'
     fi
   done
   printf '%s\n' "$increment"

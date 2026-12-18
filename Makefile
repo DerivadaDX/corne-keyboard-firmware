@@ -1,7 +1,8 @@
-.PHONY: image version build source release diagrams
+.PHONY: image version build source release diagrams lint
 
 VIAL_QMK_REF ?= dd43959ae5c08d8a28d38a1acf7b04e86b14a344
 IMAGE ?= corne-firmware-builder:$(shell printf '%.12s' '$(VIAL_QMK_REF)')
+SHELLCHECK_IMAGE := koalaman/shellcheck:v0.10.0@sha256:2097951f02e735b613f4a34de20c40f937a6c8f18ecb170612c88c34517221fb
 export IMAGE VIAL_QMK_REF TAG
 
 image:
@@ -19,3 +20,6 @@ release:
 
 diagrams:
 	python3 tools/generate-keymap-diagrams.py
+
+lint:
+	docker run --rm --network none -v "$(CURDIR)/tools:/mnt/tools:ro" -w /mnt $(SHELLCHECK_IMAGE) tools/*.sh

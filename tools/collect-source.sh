@@ -49,8 +49,9 @@ copy_compiler_dependencies() {
     sort -u |
     xargs -r realpath -e --relative-to=. |
     sort -u > "$dependency_list"
-  [[ -s $dependency_list ]] && ! grep -Eq '^(\.\.|/)' "$dependency_list" ||
+  if [[ ! -s $dependency_list ]] || grep -Eq '^(\.\.|/)' "$dependency_list"; then
     fail "Dependencias de compilación no válidas"
+  fi
   tar -cf - -T "$dependency_list" | tar -xf - -C "$vial_qmk_dir"
 }
 
@@ -91,18 +92,21 @@ preserve_build_identity() {
   local version_header=.build/obj_crkbd_r2g_vial/src/version.h
   local build_id rule_line
   local keyboard_makefile="$vial_qmk_dir/builddefs/build_keyboard.mk"
+  # shellcheck disable=SC2016
   local version_rule='$(shell $(QMK_BIN) generate-version-h $(VERSION_H_FLAGS) -q -o $(INTERMEDIATE_OUTPUT)/src/version.h)'
   build_id=$(sed -nE 's/^#define BUILD_ID \(\(uint32_t\)(0x00[0-9A-F]{6})\)$/\1/p' "$version_header")
   [[ $build_id =~ ^0x00[0-9A-F]{6}$ ]] || fail "No se pudo recuperar un único BUILD_ID de $version_header"
 
-  rule_line=$(grep -nFx "$version_rule" "$keyboard_makefile" | cut -d: -f1) &&
-    [[ $rule_line =~ ^[0-9]+$ ]] ||
+  if ! rule_line=$(grep -nFx "$version_rule" "$keyboard_makefile" | cut -d: -f1) ||
+    [[ ! $rule_line =~ ^[0-9]+$ ]]; then
     fail "Se esperaba una única regla generate-version-h en $keyboard_makefile"
+  fi
 
   sed '/^#define BUILD_ID /d' "$version_header" > "$vial_qmk_dir/util/version.h"
   mv "$vial_qmk_dir/util/build_id.py" "$vial_qmk_dir/util/build_id.upstream.py"
   printf '# Corne: identificador de la compilación original.\nprint("#define BUILD_ID ((uint32_t)%s)")\n' \
     "$build_id" > "$vial_qmk_dir/util/build_id.py"
+  # shellcheck disable=SC2016
   sed -i "${rule_line}"'c\$(shell cp util/version.h $(INTERMEDIATE_OUTPUT)/src/version.h)' "$keyboard_makefile"
   echo "✓ Fuentes recopiladas con BUILD_ID $build_id"
 }
