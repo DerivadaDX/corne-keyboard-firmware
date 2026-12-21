@@ -2,7 +2,7 @@
      role="img" aria-labelledby="title" aria-describedby="description" lang="es"
      font-family="DejaVu Sans, sans-serif" font-weight="bold" text-anchor="middle" fill="#202d43">
   <title id="title">Corne: capa base</title>
-  <desc id="description">Al mantener presionada la tecla Lower o Raise, se activa la capa correspondiente. Al mantener ambas presionadas a la vez, se activa la capa Adjust.</desc>
+  <desc id="description">Al mantener presionada la tecla Lower o Raise, se activa la capa correspondiente. Al mantener ambas presionadas a la vez, se activa la capa Adjust. En todas las capas, la tecla Tab funciona como AltGr al mantenerla presionada.</desc>
   <g fill="#edf1f6" stroke="#c6cfdd" stroke-width="1.5">
     <path d="M28 114 Q28 90 52 90 H161 C182 90 180 72 201 72 H239 C257 72 257 63 275 63 H301 C319 63 319 72 337 72 H383 C401 72 401 81 419 81 H452 Q476 81 476 105 V274 Q476 290 490 298 L539 326 Q560 338 548 359 L507 430 Q495 451 474 439 L423 410 Q412 404 400 401 L357 390 Q346 387 335 387 H304 Q280 387 280 363 V319 Q280 304 265 304 H201 C180 304 182 322 161 322 H52 Q28 322 28 298 Z"/>
     <path transform="translate(1188 0) scale(-1 1)" d="M28 114 Q28 90 52 90 H161 C182 90 180 72 201 72 H239 C257 72 257 63 275 63 H301 C319 63 319 72 337 72 H383 C401 72 401 81 419 81 H452 Q476 81 476 105 V274 Q476 290 490 298 L539 326 Q560 338 548 359 L507 430 Q495 451 474 439 L423 410 Q412 404 400 401 L357 390 Q346 387 335 387 H304 Q280 387 280 363 V319 Q280 304 265 304 H201 C180 304 182 322 161 322 H52 Q28 322 28 298 Z"/>
@@ -50,7 +50,9 @@
   <g transform="translate(72 135)">
     <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
     <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
-    <text y="4" font-size="16">Tab</text>
+    <text y="-10" font-size="16">Tab</text>
+    <rect x="-22" y="2" width="44" height="16" rx="8" fill="#ffdaea" stroke="#dfabc2"/>
+    <text y="14" font-size="11">AltGr</text>
   </g>
   <g transform="translate(144 135)">
     <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>

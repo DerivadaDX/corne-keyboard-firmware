@@ -53,9 +53,17 @@ BASELINE_OVERRIDES = {"´": 16, "`": 16, "'": 14, "^": 13, ".": 0, ",": 0}
 KEYPAD_PREFIX_FONT_SIZE = 11
 KEYPAD_PREFIX_Y = -12
 KEYPAD_LABEL_OFFSET_Y = 8
+MOD_TAP_LABEL_OFFSET_Y = -16
+HOLD_TAG_WIDTH = 44
+HOLD_TAG_HEIGHT = 16
+HOLD_TAG_Y = 2
+HOLD_TAG_FONT_SIZE = 11
+HOLD_TAG_LABEL_Y = 14
 LAYER_LABEL_FONT_SIZE = 13
 LAYER_LABEL_Y = 3
 HELD_LAYER_LABEL_Y = -1
+
+MODIFIER_COLORS = ("#ffdaea", "#dfabc2")
 
 LABELS = {
     "KC_TAB": "Tab",
@@ -117,13 +125,16 @@ KEYPAD = {
     "KC_PDOT": ".",
 }
 
+MOD_TAP_HOLD_LABELS = {"RALT_T": "AltGr"}
+
 LAYERS = [
     Layer(
         name="base",
         held_codes=(),
         description=(
             "Al mantener presionada la tecla Lower o Raise, se activa la capa correspondiente. "
-            "Al mantener ambas presionadas a la vez, se activa la capa Adjust."
+            "Al mantener ambas presionadas a la vez, se activa la capa Adjust. "
+            "En todas las capas, la tecla Tab funciona como AltGr al mantenerla presionada."
         ),
     ),
     Layer(
@@ -227,6 +238,13 @@ def validate_keyboard_layout(positions, base_codes):
         raise ValueError(f"Expected {KEY_COUNT} matching QMK and Vial positions")
 
 
+def split_mod_tap(code):
+    mod_tap = re.fullmatch(r"(\w+_T)\((\w+)\)", code)
+    if mod_tap:
+        return mod_tap[2], MOD_TAP_HOLD_LABELS[mod_tap[1]]
+    return code, None
+
+
 def resolve_key_label(code):
     if code in KEYPAD:
         return KEYPAD[code]
@@ -241,7 +259,7 @@ def select_keycap_colors(code, active):
     if code == "XXXXXXX":
         return "#dbe1e9", "#c6cfdd"
     if code in ("KC_LSFT", "KC_RSFT", "KC_LCTL", "KC_LALT", "KC_LGUI"):
-        return "#ffdaea", "#dfabc2"
+        return MODIFIER_COLORS
     if code in ("TL_LOWR", "TL_UPPR"):
         return "#cdeaff", "#97bfdf"
     return "#ffffff", "#c6cfdd"
@@ -258,7 +276,7 @@ def calculate_keycap_transform(position: KeyPosition):
     return transform
 
 
-def render_key_legend(label, keypad, transparent, active):
+def render_key_legend(label, keypad, transparent, active, hold_label):
     if len(label) == 1:
         size = SYMBOL_FONT_SIZE
     elif len(label) >= LONG_LABEL_MIN_LENGTH:
@@ -281,6 +299,12 @@ def render_key_legend(label, keypad, transparent, active):
       <rect x="{-width / 2:g}" y="{top:g}" width="{width}" height="{height}" rx="{radius}" fill="none" stroke="{ink}" stroke-dasharray="4 3"/>
       <text y="{label_y}" font-size="{LAYER_LABEL_FONT_SIZE}">{escape(label)}</text>{marker}
     </g>'''
+    if hold_label:
+        face, edge = MODIFIER_COLORS
+        width, height = HOLD_TAG_WIDTH, HOLD_TAG_HEIGHT
+        return f'''<text y="{baseline + MOD_TAP_LABEL_OFFSET_Y}" font-size="{size}">{escape(label)}</text>
+    <rect x="{-width / 2:g}" y="{HOLD_TAG_Y}" width="{width}" height="{height}" rx="{height / 2:g}" fill="{face}" stroke="{edge}"/>
+    <text y="{HOLD_TAG_LABEL_Y}" font-size="{HOLD_TAG_FONT_SIZE}">{escape(hold_label)}</text>'''
     if label:
         return f'<text y="{baseline + KEYCAP_FACE_OFFSET_Y}" font-size="{size}">{escape(label)}</text>'
     return ""
@@ -302,10 +326,12 @@ def render_keycap(code, base_code, held_codes, position: KeyPosition):
     transparent = code == "_______"
     effective_code = base_code if transparent else code
     active = transparent and effective_code in held_codes
-    label = resolve_key_label(effective_code)
-    face, edge = select_keycap_colors(effective_code, active)
+    tap_code, hold_label = split_mod_tap(effective_code)
+    label = resolve_key_label(tap_code)
+    face, edge = select_keycap_colors(tap_code, active)
     transform = calculate_keycap_transform(position)
-    legend = render_key_legend(label, keypad=effective_code in KEYPAD, transparent=transparent, active=active)
+    legend = render_key_legend(label, keypad=tap_code in KEYPAD, transparent=transparent, active=active,
+                               hold_label=hold_label)
     return render_keycap_svg(transform, position.height, face, edge, legend)
 
 

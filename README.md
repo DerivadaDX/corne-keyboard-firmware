@@ -17,15 +17,17 @@ RP2040.
 Los diagramas muestran las asignaciones del [firmware](crkbd/keymaps/vial/keymap.c) con la distribución
 **Español (Latinoamérica)** seleccionada en el sistema operativo.
 
-**Leyenda:** las teclas rosas son modificadores y las celestes cambian de capa. El azul oscuro con una flecha
-hacia abajo indica qué teclas se mantienen presionadas. El borde discontinuo indica que se conserva la función
-de la capa inferior. Las teclas grises están inactivas y `KP` identifica el teclado numérico.
+**Leyenda:** las teclas rosas son modificadores y las celestes cambian de capa. Una etiqueta rosa dentro de una
+tecla indica el modificador que se activa al mantenerla presionada. El azul oscuro con una flecha hacia abajo
+indica qué teclas se mantienen presionadas. El borde discontinuo indica que se conserva la función de la capa
+inferior. Las teclas grises están inactivas y `KP` identifica el teclado numérico.
 
 ### Base
 
 Se usa la distribución QWERTY con `Ñ`. Para cambiar de capa, se mantiene presionada `Lower`, `Raise` o ambas.
+En todas las capas, la tecla `Tab` funciona como `AltGr` al mantenerla presionada.
 
-![Capa base del Corne con Tab a la izquierda y las teclas de pulgar Lower y Raise, que juntas activan Adjust](docs/layer-0.svg)
+![Capa base del Corne con Tab a la izquierda, que funciona como AltGr al mantenerla presionada, y las teclas de pulgar Lower y Raise, que juntas activan Adjust](docs/layer-0.svg)
 
 ### Lower
 
@@ -199,17 +201,8 @@ Una vez flasheado el firmware, se puede configurar el teclado usando [Vial](http
 3. Abrir Vial - debería detectar automáticamente el teclado
 4. Configurar las capas y teclas según las preferencias
 
-### Configurar Tab y AltGr con Tap Dance
-
-Por defecto, el firmware solo asigna `Tab` a la tecla superior izquierda de la capa base. Para usar esa misma
-tecla como `AltGr` al mantenerla presionada, se requiere una configuración manual en Vial:
-
-1. En **Tap Dances**, seleccionar una entrada libre.
-2. Asignar `Tab` a **On tap** y `Alt` derecho (`AltGr`) a **On hold**. Guardar con **Save**.
-3. En **Keymap**, seleccionar la tecla `Tab` de la capa base y asignarle la entrada guardada desde **Tap Dance**.
-
-Con la distribución **Español (Latinoamérica)**, para escribir `@` se mantiene presionada la tecla configurada
-y se pulsa `Q`. Una pulsación breve sigue enviando `Tab`.
+Al actualizar el firmware, el keymap, los Tap Dances y las macros configurados con Vial se restablecen a los
+valores del firmware.
 
 ## Notas técnicas
 
