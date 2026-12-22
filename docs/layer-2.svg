@@ -71,7 +71,7 @@
   <g transform="translate(288 180)">
     <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
     <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
-    <text y="4" font-size="16">F10</text>
+    <text y="4" font-size="16">F8</text>
   </g>
   <g transform="translate(900 180)">
     <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
@@ -81,12 +81,12 @@
   <g transform="translate(216 189)">
     <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
     <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
-    <text y="4" font-size="16">F9</text>
+    <text y="4" font-size="16">F7</text>
   </g>
   <g transform="translate(360 189)">
     <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
     <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
-    <text y="4" font-size="16">F11</text>
+    <text y="4" font-size="16">F9</text>
   </g>
   <g transform="translate(828 189)">
     <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
@@ -101,7 +101,7 @@
   <g transform="translate(432 198)">
     <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
     <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
-    <text y="4" font-size="16">F12</text>
+    <text y="4" font-size="16">F10</text>
   </g>
   <g transform="translate(756 198)">
     <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
@@ -116,7 +116,7 @@
   <g transform="translate(144 207)">
     <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
     <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
-    <text y="4" font-size="16">F8</text>
+    <text y="4" font-size="16">F6</text>
   </g>
   <g transform="translate(1044 207)">
     <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
@@ -137,11 +137,13 @@
   </g>
   <g transform="translate(216 261)">
     <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
-    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#dbe1e9" stroke="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="4" font-size="16">F11</text>
   </g>
   <g transform="translate(360 261)">
     <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>
-    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#dbe1e9" stroke="#c6cfdd"/>
+    <rect x="-31" y="-32" width="62" height="60" rx="10" fill="#ffffff" stroke="#c6cfdd"/>
+    <text y="4" font-size="16">F12</text>
   </g>
   <g transform="translate(828 261)">
     <rect x="-31" y="-29" width="62" height="60" rx="10" fill="#c6cfdd"/>

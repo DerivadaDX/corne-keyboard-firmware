@@ -37,10 +37,9 @@ Al mantener presionada `Lower`, se accede a los números, las flechas y las tecl
 
 ### Raise
 
-Al mantener presionada `Raise`, se accede a las teclas de función y los símbolos. `F6` y `F7` se dejaron
-sin asignar intencionalmente.
+Al mantener presionada `Raise`, se accede a las teclas de función y los símbolos.
 
-![Capa Raise con F1 a F5 y F8 a F12 a la izquierda y símbolos como los signos de interrogación y las llaves a la derecha](docs/layer-2.svg)
+![Capa Raise con F1 a F12 a la izquierda y símbolos como los signos de interrogación y las llaves a la derecha](docs/layer-2.svg)
 
 ### Adjust
 
