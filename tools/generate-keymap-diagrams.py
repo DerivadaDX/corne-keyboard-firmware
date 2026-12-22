@@ -75,8 +75,8 @@ LABELS = {
     "KC_LALT": "Alt",
     "KC_SPC": "Space",
     "KC_ENT": "Enter",
-    "TL_LOWR": "Lower",
-    "TL_UPPR": "Raise",
+    "TL_LOWR": "Nav",
+    "TL_UPPR": "Sym",
     "KC_RSFT": "Shift",
     "KC_LGUI": "GUI",
     "KC_CAPS": "Caps",
@@ -129,34 +129,34 @@ MOD_TAP_HOLD_LABELS = {"RALT_T": "AltGr"}
 
 LAYERS = [
     Layer(
-        name="base",
+        name="Letters",
         held_codes=(),
         description=(
-            "Al mantener presionada la tecla Lower o Raise, se activa la capa correspondiente. "
-            "Al mantener ambas presionadas a la vez, se activa la capa Adjust. "
+            "Al mantener presionada la tecla Nav o Sym, se activa la capa correspondiente. "
+            "Al mantener ambas presionadas a la vez, se activa la capa Numpad. "
             "En todas las capas, la tecla Tab funciona como AltGr al mantenerla presionada."
         ),
     ),
     Layer(
-        name="Lower",
+        name="Nav",
         held_codes=("TL_LOWR",),
         description=(
-            "Al mantener presionada Lower, se accede a los números y las teclas de navegación."
+            "Al mantener presionada Nav, se accede a los números y las teclas de navegación."
         ),
     ),
     Layer(
-        name="Raise",
+        name="Sym",
         held_codes=("TL_UPPR",),
         description=(
-            "Al mantener presionada Raise, se accede a las teclas de función y los símbolos. "
+            "Al mantener presionada Sym, se accede a las teclas de función y los símbolos. "
             "Las teclas de los acentos grave y circunflejo funcionan como teclas muertas."
         ),
     ),
     Layer(
-        name="Adjust",
+        name="Numpad",
         held_codes=("TL_LOWR", "TL_UPPR"),
         description=(
-            "La capa Adjust se activa al mantener presionadas Lower y Raise a la vez. "
+            "La capa Numpad se activa al mantener presionadas Nav y Sym a la vez. "
             "KP identifica el teclado numérico. "
             "La coma y el punto indican el código de cada tecla física."
         ),
@@ -182,7 +182,7 @@ LAYER_ACTIVATION_GUIDE = '''  <g stroke="#3786c6" stroke-width="2.5" stroke-line
     <path d="M588 466H600 M594 460V472" stroke="#205784"/>
   </g>
   <rect x="536" y="514" width="116" height="40" rx="20" fill="#e0f1ff" stroke="#97bfdf"/>
-  <text x="594" y="541" font-size="20" fill="#194c76">Adjust</text>'''
+  <text x="594" y="541" font-size="20" fill="#194c76">Numpad</text>'''
 
 
 def load_layer_assignments():

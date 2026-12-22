@@ -22,31 +22,31 @@ tecla indica el modificador que se activa al mantenerla presionada. El azul oscu
 indica qué teclas se mantienen presionadas. El borde discontinuo indica que se conserva la función de la capa
 inferior. Las teclas grises están inactivas y `KP` identifica el teclado numérico.
 
-### Base
+### Letters
 
-Se usa la distribución QWERTY con `Ñ`. Para cambiar de capa, se mantiene presionada `Lower`, `Raise` o ambas.
+Se usa la distribución QWERTY con `Ñ`. Para cambiar de capa, se mantiene presionada `Nav`, `Sym` o ambas.
 En todas las capas, la tecla `Tab` funciona como `AltGr` al mantenerla presionada.
 
-![Capa base del Corne con Tab a la izquierda, que funciona como AltGr al mantenerla presionada, y las teclas de pulgar Lower y Raise, que juntas activan Adjust](docs/layer-0.svg)
+![Capa Letters del Corne con Tab a la izquierda, que funciona como AltGr al mantenerla presionada, y las teclas de pulgar Nav y Sym, que juntas activan Numpad](docs/layer-0.svg)
 
-### Lower
+### Nav
 
-Al mantener presionada `Lower`, se accede a los números, las flechas y las teclas de navegación.
+Al mantener presionada `Nav`, se accede a los números, las flechas y las teclas de navegación.
 
-![Capa Lower con los números del 1 al 0 en la fila superior y las flechas y las teclas de navegación a la derecha](docs/layer-1.svg)
+![Capa Nav con los números del 1 al 0 en la fila superior y las flechas y las teclas de navegación a la derecha](docs/layer-1.svg)
 
-### Raise
+### Sym
 
-Al mantener presionada `Raise`, se accede a las teclas de función y los símbolos.
+Al mantener presionada `Sym`, se accede a las teclas de función y los símbolos.
 
-![Capa Raise con F1 a F12 a la izquierda y símbolos como los signos de interrogación y las llaves a la derecha](docs/layer-2.svg)
+![Capa Sym con F1 a F12 a la izquierda y símbolos como los signos de interrogación y las llaves a la derecha](docs/layer-2.svg)
 
-### Adjust
+### Numpad
 
-Al mantener presionadas `Lower` y `Raise` al mismo tiempo, se puede encender o apagar la iluminación RGB
+Al mantener presionadas `Nav` y `Sym` al mismo tiempo, se puede encender o apagar la iluminación RGB
 y usar el teclado numérico.
 
-![Capa Adjust con el control RGB a la izquierda y el teclado numérico a la derecha, con el cero en el pulgar derecho](docs/layer-3.svg)
+![Capa Numpad con el control RGB a la izquierda y el teclado numérico a la derecha, con el cero en el pulgar derecho](docs/layer-3.svg)
 
 ### Regenerar los diagramas
 
