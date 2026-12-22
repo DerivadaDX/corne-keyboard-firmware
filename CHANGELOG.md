@@ -2,6 +2,25 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.6.0](https://github.com/DerivadaDX/corne-keyboard-firmware/compare/v2.5.0...v2.6.0) (2026-12-22)
+
+### Features
+
+* **keymap:** se agregaron F6 y F7 a la capa Raise y se reordenaron las teclas de función ([3011eed](https://github.com/DerivadaDX/corne-keyboard-firmware/commit/3011eedebfec1982d09511cf0389df4a1edd56ab))
+* **keymap:** se reemplazó Tab por un Mod-Tap con AltGr en las cuatro capas ([f0ced74](https://github.com/DerivadaDX/corne-keyboard-firmware/commit/f0ced74ed986a927649e366085d61c35b5511b46))
+* **keymap:** se renombraron las capas a Letters, Nav, Sym y Numpad ([80cace6](https://github.com/DerivadaDX/corne-keyboard-firmware/commit/80cace698e57870b6ac590b3871b244a3aa64cc0))
+
+### Code Refactoring
+
+* **diagramas:** se reorganizó el generador y se redactaron las descripciones en estilo impersonal ([089a40a](https://github.com/DerivadaDX/corne-keyboard-firmware/commit/089a40a2381a128fd13bac3d04903faf73f11132))
+
+### Chores
+
+* **licencias:** se agregó la licencia gplv3 y se documentó la descarga del código fuente del firmware ([b6cd3e0](https://github.com/DerivadaDX/corne-keyboard-firmware/commit/b6cd3e077806e2922f0952cc29f96ffe9fd8d393))
+* **release:** se automatizó el empaquetado y la publicación de las fuentes correspondientes al firmware ([cbad534](https://github.com/DerivadaDX/corne-keyboard-firmware/commit/cbad534360c8d12a6cab5c2e1c8d9a536f8c3db1))
+* **release:** se incorporó la validación de cambios de firmware al versionado y se configuraron las secciones del changelog ([a65a823](https://github.com/DerivadaDX/corne-keyboard-firmware/commit/a65a8238e2c53ff994343a2fcf6300b4983b2a95))
+* **tooling:** se migró la compilación del firmware a una imagen de docker ([6745770](https://github.com/DerivadaDX/corne-keyboard-firmware/commit/674577019f143f59c5afca9ebf65b9ab32fa9fb7))
+
 ## [2.5.0](https://github.com/DerivadaDX/corne-keyboard-firmware/compare/v2.4.0...v2.5.0) (2026-12-01)
 
 ### Features
